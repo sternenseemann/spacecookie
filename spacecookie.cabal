@@ -75,7 +75,7 @@ executable spacecookie
   build-depends:       spacecookie
                      , aeson >= 1.5 && < 2.4
                      , systemd >= 2.1.0 && < 2.5
-                     , fast-logger >= 2.4.0 && < 3.3
+                     , fast-logger >= 2.4.0 && < 3.4
                      , unix >= 2.7 && < 2.9
                      , file-io >= 0.1.0 && < 0.3
   hs-source-dirs:      server
